@@ -5,17 +5,15 @@
     <remote name="Lineage" fetch="https://github.com/LineageOS" />
 
     <!-- Device-Tree e Device-Common -->
-    <project path="device/motorola/devon" name="device_motorola_devon" remote="Dt" revision="Fifteen"  />
-    <project path="device/motorola/rhode" name="device_motorola_rhode" remote="Dt" revision="Fifteen"  />
-    <project path="device/motorola/sm6225-common" name="device_motorola_sm6225-common" remote="Dt" revision="Fifteen"  />
+    <project path="device/motorola/devon" name="device_motorola_devon" remote="Dt" revision="16.2"  />
+    <project path="device/motorola/sm6225-common" name="device_motorola_sm6225-common" remote="Dt" revision="16.2"  />
 
     <!-- Vendor e Vendor-Common -->
-    <project path="vendor/motorola/devon" name="proprietary_vendor_motorola_devon" remote="Vendor" revision="lineage-23.0"  />
-    <project path="vendor/motorola/rhode" name="proprietary_vendor_motorola_rhode" remote="Vendor" revision="lineage-23.0"  />
-    <project path="vendor/motorola/sm6225-common" name="proprietary_vendor_motorola_sm6225-common" remote="Vendor" revision="lineage-23.0"  />
+    <project path="vendor/motorola/devon" name="proprietary_vendor_motorola_devon" remote="Vendor" revision="lineage-23.2"  />
+    <project path="vendor/motorola/sm6225-common" name="proprietary_vendor_motorola_sm6225-common" remote="Vendor" revision="lineage-23.2"  />
     
     <!-- Kernel e Dependências -->
-    <project path="kernel/motorola/sm6225" name="android_kernel_motorola_sm6225" remote="Lineage" revision="lineage-23.0"  />
-    <project path="hardware/motorola" name="android_hardware_motorola" remote="Lineage" revision="lineage-23.0"  />
+    <project path="kernel/motorola/sm6225" name="android_kernel_motorola_sm6225" remote="Dt" revision="droidspace"  />
+    <project path="hardware/motorola" name="android_hardware_motorola" remote="Lineage" revision="lineage-23.2"  />
 
 </manifest>
